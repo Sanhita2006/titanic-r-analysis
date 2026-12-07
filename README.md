@@ -2,243 +2,272 @@
 
 # 🚢 TITANIC DATA ANALYTICS
 
-### EXPLORATORY DATA ANALYSIS · DATA CLEANING · VISUALIZATION
+### A THREE-STAGE DATA ANALYSIS & MODELING JOURNEY USING R
 
-**Turning Raw Passenger Data Into Meaningful Insights**
+**EXPLORE → TRANSFORM → VISUALIZE → MODEL → EVALUATE**
 
-An end-to-end beginner-friendly data analytics project using R Programming to explore Titanic passenger records, clean and transform data, perform statistical analysis, and discover patterns through visualizations.
+A practical R-based data analytics project that transforms raw Titanic passenger records into cleaned data, meaningful visualizations, statistical insights, and a Logistic Regression classification model.
 
 <br/>
 
 <img src="https://img.shields.io/badge/R-Programming-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
-<img src="https://img.shields.io/badge/EDA-Analytics-0D9488?style=for-the-badge" alt="EDA"/>
-<img src="https://img.shields.io/badge/Data-Cleaning-EA580C?style=for-the-badge" alt="Data Cleaning"/>
-<img src="https://img.shields.io/badge/Visualization-R_Graphics-7C3AED?style=for-the-badge" alt="Visualization"/>
-<img src="https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge" alt="Status"/>
+<img src="https://img.shields.io/badge/EDA-Data_Analytics-0D9488?style=for-the-badge" alt="EDA"/>
+<img src="https://img.shields.io/badge/Visualization-Base_R-7C3AED?style=for-the-badge" alt="Visualization"/>
+<img src="https://img.shields.io/badge/Model-Logistic_Regression-EA580C?style=for-the-badge" alt="Logistic Regression"/>
+<img src="https://img.shields.io/badge/Project-3_Stages-16A34A?style=for-the-badge" alt="Three stages"/>
 
 <br/><br/>
 
-[📂 Repository](https://github.com/Sanhita2006/titanic-r-analysis) · [📊 Week 1](titanic_analysis.R) · [📈 Week 2](week2_visualization.R)
+<img src="https://skillicons.dev/icons?i=r,git,github&theme=dark&perline=3" alt="Technology Stack"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=r,git,github&theme=dark&perline=3" alt="R, Git and GitHub"/>
+[📂 Repository](https://github.com/Sanhita2006/titanic-r-analysis) · [🧹 Data Cleaning](titanic_analysis.R) · [📊 Visualization](week2_visualization.R) · [🤖 Modeling](week3_modeling.R)
 
 </div>
 
 ---
 
-## 📑 TABLE OF CONTENTS
+# 📑 TABLE OF CONTENTS
 
 | No. | Section |
 |:---:|---|
 | 01 | [Project Overview](#-01--project-overview) |
 | 02 | [Project Objectives](#-02--project-objectives) |
 | 03 | [Dataset Information](#-03--dataset-information) |
-| 04 | [Project Architecture](#-04--project-architecture) |
-| 05 | [Week 1 — Data Cleaning](#-05--week-1--data-cleaning--preprocessing) |
-| 06 | [Week 2 — Data Visualization](#-06--week-2--data-visualization) |
-| 07 | [Technology Stack](#-07--technology-stack) |
-| 08 | [Project Structure](#-08--project-structure) |
-| 09 | [Installation & Execution](#-09--installation--execution) |
-| 10 | [Key Learnings](#-10--key-learnings) |
-| 11 | [Future Roadmap](#-11--future-roadmap) |
-| 12 | [Author](#-12--author) |
+| 04 | [System Architecture](#-04--system-architecture) |
+| 05 | [Stage 01 — Data Cleaning](#-05--stage-01--data-cleaning--preprocessing) |
+| 06 | [Stage 02 — Data Visualization](#-06--stage-02--data-visualization) |
+| 07 | [Stage 03 — Statistical Modeling](#-07--stage-03--statistical-analysis--predictive-modeling) |
+| 08 | [Technology Stack](#-08--technology-stack) |
+| 09 | [Repository Structure](#-09--repository-structure) |
+| 10 | [Installation & Execution](#-10--installation--execution) |
+| 11 | [Key Learnings](#-11--key-learnings) |
+| 12 | [Future Roadmap](#-12--future-roadmap) |
+| 13 | [Author](#-13--author) |
 
 ---
 
 # 🎯 01 — PROJECT OVERVIEW
 
-The Titanic dataset is a classic dataset for learning data analysis, statistical computing, and visualization.
+The Titanic disaster is one of the most widely studied datasets in data analytics and machine learning education.
 
-This project focuses on exploring passenger information and understanding survival-related patterns using **R Programming**.
+This project uses the Titanic passenger dataset to demonstrate a complete foundational data analytics workflow using **R Programming**.
 
-It follows a two-week analytical journey, starting from raw CSV data and progressing towards a cleaned dataset and meaningful visual representations.
+Rather than focusing on a single analysis, the project is organized into three connected stages.
 
-### ✨ What This Project Does
+<details>
+<summary><b>🧹 STAGE 01 — Data Cleaning & Preprocessing</b></summary>
 
-- Imports and examines passenger data.
-- Performs Exploratory Data Analysis (EDA).
-- Identifies and handles missing values.
-- Inspects potential outliers in passenger fares.
-- Applies Min-Max normalization.
-- Encodes categorical variables.
-- Performs correlation analysis.
-- Generates four different statistical visualizations.
-- Exports a cleaned dataset for further analysis.
+Transform the original passenger dataset into a structured dataset suitable for further analysis.
 
-### 🎯 Main Goal
+- Dataset inspection and Exploratory Data Analysis.
+- Missing value identification and treatment.
+- Fare outlier inspection.
+- Min-Max normalization.
+- Categorical feature encoding.
+- Correlation analysis.
+- Cleaned CSV generation.
 
-To demonstrate how raw datasets can be transformed into structured, analysis-ready information using fundamental data analytics techniques.
+</details>
+
+<details>
+<summary><b>📊 STAGE 02 — Data Visualization</b></summary>
+
+Explore passenger characteristics and survival-related patterns through statistical charts.
+
+- Survival count by gender.
+- Passenger age distribution.
+- Age vs Fare scatter plot by passenger class.
+- Fare variation across passenger IDs.
+
+</details>
+
+<details>
+<summary><b>🤖 STAGE 03 — Statistical Analysis & Modeling</b></summary>
+
+Apply statistical hypothesis testing and build a Logistic Regression model to classify passenger survival.
+
+- Shapiro-Wilk normality tests.
+- Wilcoxon rank-sum test.
+- Chi-square association test.
+- Correlation analysis.
+- Train-test split.
+- Logistic Regression classification.
+- Confusion matrix and accuracy.
+- Model diagnostic plots.
+
+</details>
+
+### 💡 Project Vision
+
+To demonstrate how raw data evolves into analytical insights and how statistical modeling can be used to investigate classification problems.
 
 ---
 
 # 🎯 02 — PROJECT OBJECTIVES
 
-<details>
-<summary><b>🔍 Data Exploration</b></summary>
-
-Understand dataset structure, variable types, missing values, and statistical summaries.
-
-</details>
-
-<details>
-<summary><b>🧹 Data Preprocessing</b></summary>
-
-Apply missing value treatment, remove the highly incomplete Cabin column, normalize numerical features, and encode categorical variables.
-
-</details>
-
-<details>
-<summary><b>📊 Statistical Analysis</b></summary>
-
-Explore numerical relationships using descriptive statistics and correlation analysis.
-
-</details>
-
-<details>
-<summary><b>📈 Data Visualization</b></summary>
-
-Create visual representations to understand passenger age, gender-wise survival counts, fare variation, and relationships between age and fare.
-
-</details>
+| Objective | Implementation |
+|---|---|
+| Data Exploration | Inspect dataset structure and summary |
+| Data Cleaning | Handle missing values |
+| Feature Transformation | Normalization and categorical encoding |
+| Statistical Analysis | Hypothesis testing and correlation |
+| Data Visualization | Generate statistical charts |
+| Predictive Modeling | Build Logistic Regression classifier |
+| Model Evaluation | Confusion matrix and test accuracy |
+| Model Diagnostics | Examine diagnostic plots |
 
 ---
 
 # 📂 03 — DATASET INFORMATION
 
-### Dataset Overview
+### Titanic Passenger Dataset
 
-<sub>Source file: `tested.csv`</sub>
-
-| Attribute | Information |
-|---|---|
-| Dataset | Titanic Passenger Dataset |
-| Records | 418 passengers |
-| Original Features | 12 columns |
-| Format | CSV |
-| Processed Output | `titanic_cleaned.csv` |
+<box border radius="lg" padding={3} gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <text color="secondary" size="xs">PASSENGER RECORDS</text>
+      <title size="2xl" color="default" tabularNums>418</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">ORIGINAL FEATURES</text>
+      <title size="2xl" color="default" tabularNums>12</title>
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">DATA FORMAT</text>
+      **CSV**
+    </grid-item>
+    <grid-item>
+      <text color="secondary" size="xs">TARGET VARIABLE</text>
+      **Survived**
+    </grid-item>
+  </grid>
+</box>
 
 ### Dataset Features
 
 | Feature | Description |
 |---|---|
 | PassengerId | Unique passenger identifier |
-| Survived | Survival indicator (0 = No, 1 = Yes) |
+| Survived | Survival status (0 = No, 1 = Yes) |
 | Pclass | Passenger ticket class |
 | Name | Passenger name |
 | Sex | Passenger gender |
 | Age | Passenger age |
 | SibSp | Siblings/spouses aboard |
 | Parch | Parents/children aboard |
-| Ticket | Ticket number |
+| Ticket | Ticket identifier |
 | Fare | Passenger ticket fare |
 | Cabin | Cabin information |
 | Embarked | Port of embarkation |
 
-### 📁 Input & Output
+### Input & Processed Dataset
 
-<box>
-  <row align="center" gap={3}>
-    <icon name="file-spreadsheet" color="#16A34A" size="2xl"/>
-    <box flex="1" gap={1}>
-      **tested.csv**
-      <text color="secondary" size="xs">Original passenger dataset · Input</text>
-    </box>
-    <badge color="success">INPUT</badge>
-  </row>
-  <divider color="subtle"/>
-  <row align="center" gap={3}>
-    <icon name="file-code" color="#2563EB" size="2xl"/>
-    <box flex="1" gap={1}>
-      **titanic_cleaned.csv**
-      <text color="secondary" size="xs">Processed passenger dataset · Output</text>
-    </box>
-    <badge color="info">OUTPUT</badge>
-  </row>
-</box>
+| File | Role |
+|---|---|
+| `tested.csv` | Original input dataset |
+| `titanic_cleaned.csv` | Processed dataset used in subsequent stages |
 
-The cleaned dataset contains additional features:
-
-- `Age_Normalized`
-- `Fare_Normalized`
-- `Sex_Encoded`
-- `Embarked_Encoded`
-
-The original `Cabin` column is removed during preprocessing.
+The cleaned dataset contains additional normalized and encoded features, including `Age_Normalized`, `Fare_Normalized`, `Sex_Encoded`, and `Embarked_Encoded`.
 
 ---
 
-# 🔄 04 — PROJECT ARCHITECTURE
+# 🏗️ 04 — SYSTEM ARCHITECTURE
 
-### Complete Data Analytics Pipeline
+## The Complete Data Analytics Pipeline
 
-The project is divided into two connected stages.
+This is the central architecture of the project.
+
+The three stages are connected through a shared dataset, allowing each stage to build on the results of the previous stage.
 
 ```mermaid
-flowchart TD
+flowchart TB
 
-    A(["🚢 ORIGINAL TITANIC DATASET<br/>tested.csv"])
+    A(["🚢 ORIGINAL DATASET<br/>tested.csv"])
 
-    subgraph WEEK1["WEEK 1 — DATA CLEANING & PREPROCESSING"]
-        B["📥 Dataset Loading"]
+    subgraph S1["STAGE 01 — DATA PREPARATION"]
+        direction TB
+        B["📥 Load & Inspect Data"]
         C["🔍 Exploratory Data Analysis"]
-        D["🧩 Missing Value Detection"]
-        E["🧹 Data Cleaning"]
-        F["📦 Fare Outlier Inspection"]
-        G["⚖️ Min-Max Normalization"]
-        H["🔢 Categorical Encoding"]
-        I["📈 Correlation Analysis"]
-        J[("💾 titanic_cleaned.csv")]
+        D["🧩 Missing Value Treatment"]
+        E["📦 Fare Outlier Inspection"]
+        F["⚖️ Min-Max Normalization"]
+        G["🔢 Categorical Encoding"]
+        H["📈 Correlation Analysis"]
+        I[("💾 CLEANED DATASET<br/>titanic_cleaned.csv")]
+
+        B --> C --> D --> E --> F --> G --> H --> I
     end
 
-    subgraph WEEK2["WEEK 2 — DATA VISUALIZATION"]
-        K["👥 Survival by Gender"]
-        L["📊 Age Distribution"]
-        M["🔵 Age vs Fare"]
-        N["📉 Fare Variation"]
+    subgraph S2["STAGE 02 — VISUAL ANALYTICS"]
+        direction TB
+        J["👥 Survival by Gender"]
+        K["📊 Age Distribution"]
+        L["🔵 Age vs Fare"]
+        M["📉 Fare Variation"]
+
+        J --> N["📊 VISUAL INSIGHTS"]
+        K --> N
+        L --> N
+        M --> N
     end
 
-    O(["🎯 VISUAL DATA INSIGHTS"])
+    subgraph S3["STAGE 03 — STATISTICAL MODELING"]
+        direction TB
+        O["🧪 Hypothesis Testing"]
+        P["📐 Correlation Analysis"]
+        Q["✂️ 80/20 Train-Test Split"]
+        R["🤖 Logistic Regression"]
+        T["🎯 Survival Classification"]
+        U["📋 Confusion Matrix & Accuracy"]
+        V["🔬 Model Diagnostics"]
 
-    A --> B --> C --> D --> E --> F --> G --> H --> I --> J
+        O --> P --> Q --> R --> T --> U --> V
+    end
 
-    J --> K
-    J --> L
-    J --> M
-    J --> N
+    W(["🏁 ANALYTICAL OUTPUT<br/>Insights + Model Evaluation"])
 
-    K --> O
-    L --> O
-    M --> O
-    N --> O
+    A --> B
+    I --> J
+    I --> O
+    N --> W
+    V --> W
 
-    style A fill:#172554,color:#ffffff,stroke:#60a5fa
-    style J fill:#164e63,color:#ffffff,stroke:#22d3ee
-    style O fill:#14532d,color:#ffffff,stroke:#4ade80
+    style A fill:#172554,color:#ffffff,stroke:#60A5FA
+    style I fill:#164E63,color:#ffffff,stroke:#22D3EE
+    style N fill:#312E81,color:#ffffff,stroke:#A78BFA
+    style R fill:#713F12,color:#ffffff,stroke:#FBBF24
+    style W fill:#14532D,color:#ffffff,stroke:#4ADE80
 ```
 
-### How the Pipeline Works
+### Architecture Explanation
 
-| Stage | Process | Result |
-|---|---|---|
-| 01 | Load original dataset | Raw data available |
-| 02 | Explore and inspect | Dataset understanding |
-| 03 | Clean missing values | Improved data quality |
-| 04 | Transform features | Normalized and encoded data |
-| 05 | Analyze correlations | Numerical relationships |
-| 06 | Export cleaned dataset | Processed CSV |
-| 07 | Generate visualizations | Four analytical charts |
+| Stage | Input | Processing | Output |
+|---|---|---|---|
+| Stage 01 | `tested.csv` | Cleaning, transformation, EDA | `titanic_cleaned.csv` |
+| Stage 02 | `titanic_cleaned.csv` | Statistical visualization | Four charts |
+| Stage 03 | `titanic_cleaned.csv` | Hypothesis testing and Logistic Regression | Model evaluation and diagnostics |
+
+### How the Stages Connect
+
+**01 → 02:** The cleaned dataset becomes the foundation for visual analysis.
+
+**01 → 03:** The same cleaned dataset is used for statistical testing and model development.
+
+**02 + 03:** Visualization and modeling provide complementary ways to explore passenger survival patterns.
 
 ---
 
-# 🧹 05 — WEEK 1 — DATA CLEANING & PREPROCESSING
+# 🧹 05 — STAGE 01 — DATA CLEANING & PREPROCESSING
 
-<badge color="success">SCRIPT: titanic_analysis.R</badge>
+<badge color="success">titanic_analysis.R</badge>
 
-The first stage focuses on preparing the original Titanic dataset for statistical analysis and visualization.
+The first stage focuses on preparing the original dataset for statistical analysis.
 
-### 01. Dataset Loading
+### Processing Steps
+
+**1. Dataset Loading & Inspection**
 
 ```r
 df <- read.csv(
@@ -246,23 +275,15 @@ df <- read.csv(
   stringsAsFactors = FALSE,
   na.strings = c("", "NA")
 )
-```
 
-### 02. Exploratory Data Analysis
-
-The dataset is examined using:
-
-```r
 str(df)
 summary(df)
 colSums(is.na(df))
 ```
 
-These functions help understand the structure, statistical summary, and missing values.
+**2. Missing Value Treatment**
 
-### 03. Missing Value Treatment
-
-Median imputation is applied to the Age and Fare columns.
+Median imputation is applied to Age and Fare.
 
 ```r
 df$Age[is.na(df$Age)] <-
@@ -270,25 +291,17 @@ df$Age[is.na(df$Age)] <-
 
 df$Fare[is.na(df$Fare)] <-
   median(df$Fare, na.rm = TRUE)
-```
 
-Missing Embarked values are replaced with `"S"`.
-
-```r
 df$Embarked[is.na(df$Embarked)] <- "S"
 ```
 
-### 04. Removing Cabin Column
-
-The Cabin column is removed because it contains a large number of missing values.
+**3. Removing Cabin Column**
 
 ```r
 df$Cabin <- NULL
 ```
 
-### 05. Outlier Detection
-
-A boxplot is used to inspect extreme Fare values.
+**4. Fare Outlier Inspection**
 
 ```r
 boxplot(
@@ -299,20 +312,13 @@ boxplot(
 )
 ```
 
-*Note: The script visualizes potential outliers; it does not remove them.*
+**5. Min-Max Normalization**
 
-### 06. Min-Max Normalization
-
-Age and Fare values are scaled between 0 and 1.
-
-**Mathematical Formula:**
+Formula:
 
 \[
-X_{normalized} =
-\frac{X-X_{min}}{X_{max}-X_{min}}
+X_{norm}=\frac{X-X_{min}}{X_{max}-X_{min}}
 \]
-
-**R Implementation:**
 
 ```r
 min_max_norm <- function(x) {
@@ -323,9 +329,7 @@ df$Age_Normalized <- min_max_norm(df$Age)
 df$Fare_Normalized <- min_max_norm(df$Fare)
 ```
 
-### 07. Categorical Encoding
-
-Categorical variables are converted into numerical representations.
+**6. Categorical Encoding**
 
 ```r
 df$Sex_Encoded <-
@@ -335,19 +339,7 @@ df$Embarked_Encoded <-
   as.numeric(factor(df$Embarked))
 ```
 
-**Encoding Reference**
-
-| Original Category | Encoded Value |
-|---|:---:|
-| Female | 1 |
-| Male | 2 |
-| C | 1 |
-| Q | 2 |
-| S | 3 |
-
-### 08. Correlation Analysis
-
-A correlation matrix is generated for selected numerical features.
+**7. Correlation Analysis**
 
 ```r
 numeric_cols <- df[
@@ -358,9 +350,7 @@ numeric_cols <- df[
 cor(numeric_cols)
 ```
 
-This helps examine relationships among selected numerical variables.
-
-### 09. Export Cleaned Data
+**8. Export Processed Data**
 
 ```r
 write.csv(
@@ -371,19 +361,19 @@ write.csv(
 ```
 
 <row align="center" gap={2}>
-  <icon name="check-circle-filled" color="success" size="lg"/>
-  **Week 1 Output: `titanic_cleaned.csv`**
+  <icon name="check-circle-filled" color="success"/>
+  **Stage 01 Output:** `titanic_cleaned.csv`
 </row>
 
 ---
 
-# 📈 06 — WEEK 2 — DATA VISUALIZATION
+# 📊 06 — STAGE 02 — DATA VISUALIZATION
 
-<badge color="info">SCRIPT: week2_visualization.R</badge>
+<badge color="info">week2_visualization.R</badge>
 
-The second stage uses the processed dataset to generate four visualizations using Base R Graphics.
+The second stage uses the processed dataset to explore passenger characteristics through four statistical charts.
 
-### Loading the Processed Dataset
+### Dataset Input
 
 ```r
 df <- read.csv(
@@ -392,11 +382,11 @@ df <- read.csv(
 )
 ```
 
-### 📊 Visualization 01 — Survival Count by Gender
+### Visualization 01 — Survival Count by Gender
 
 <badge>BAR CHART</badge>
 
-Compares survived and non-survived passenger counts across gender categories.
+Compares the survival and non-survival counts across gender categories.
 
 ```r
 barplot(
@@ -410,15 +400,11 @@ barplot(
 )
 ```
 
-**Analytical Purpose:**
-- Compare gender-wise survival counts.
-- Explore differences between survival categories.
-
-### 📊 Visualization 02 — Passenger Age Distribution
+### Visualization 02 — Passenger Age Distribution
 
 <badge>HISTOGRAM</badge>
 
-Displays the frequency distribution of passenger ages.
+Shows the frequency distribution of passenger ages.
 
 ```r
 hist(
@@ -432,15 +418,11 @@ hist(
 )
 ```
 
-**Analytical Purpose:**
-- Understand passenger age distribution.
-- Identify age ranges with higher passenger frequency.
-
-### 🔵 Visualization 03 — Age vs Fare by Passenger Class
+### Visualization 03 — Age vs Fare by Passenger Class
 
 <badge>SCATTER PLOT</badge>
 
-Explores the relationship between passenger age and ticket fare, with passenger class represented through point colors.
+Explores the relationship between passenger age and ticket fare, with different passenger classes represented through point colors.
 
 ```r
 plot(
@@ -461,15 +443,11 @@ legend(
 )
 ```
 
-**Analytical Purpose:**
-- Explore the relationship between Age and Fare.
-- Distinguish observations across passenger classes.
-
-### 📉 Visualization 04 — Fare Variation Across Passenger Records
+### Visualization 04 — Fare Variation Across Passenger Records
 
 <badge>LINE CHART</badge>
 
-Displays fare values against Passenger ID.
+Displays the variation in fare values against passenger IDs.
 
 ```r
 plot(
@@ -484,37 +462,226 @@ plot(
 )
 ```
 
-**Analytical Purpose:**
-- Observe fare variation across passenger records.
-- Examine changes in fare values across Passenger IDs.
+### Visualization Overview
 
-### Visualization Summary
-
-| No. | Chart | Main Purpose |
-|:---:|---|---|
-| 01 | Bar Chart | Gender-wise survival comparison |
-| 02 | Histogram | Age distribution |
-| 03 | Scatter Plot | Age vs Fare by class |
-| 04 | Line Chart | Fare variation by Passenger ID |
+| Visualization | Purpose |
+|---|---|
+| Bar Chart | Gender-wise survival comparison |
+| Histogram | Age distribution |
+| Scatter Plot | Age vs Fare by passenger class |
+| Line Chart | Fare variation by Passenger ID |
 
 <row align="center" gap={2}>
-  <icon name="chart-no-axes-combined" color="success" size="lg"/>
-  **Week 2 Output: Four statistical visualizations**
+  <icon name="chart-no-axes-combined" color="success"/>
+  **Stage 02 Output:** Four statistical visualizations
 </row>
 
 ---
 
-# 🛠️ 07 — TECHNOLOGY STACK
+# 🤖 07 — STAGE 03 — STATISTICAL ANALYSIS & PREDICTIVE MODELING
+
+<badge color="warning">week3_modeling.R</badge>
+
+The third stage moves beyond visualization into statistical inference and predictive classification.
+
+The objective is to investigate relationships in the dataset and build a Logistic Regression model to classify passenger survival.
+
+### 01. Processed Dataset Loading
+
+```r
+df <- read.csv(
+  "titanic_cleaned.csv",
+  stringsAsFactors = FALSE
+)
+
+df$Survived <- as.factor(df$Survived)
+df$Sex <- as.factor(df$Sex)
+df$Pclass <- as.factor(df$Pclass)
+```
+
+### 02. Statistical Hypothesis Testing
+
+The project applies three main statistical testing techniques.
+
+| Test | Purpose |
+|---|---|
+| Shapiro-Wilk Test | Check normality of sampled Age and Fare values |
+| Wilcoxon Rank-Sum Test | Compare Fare distributions between genders |
+| Chi-Square Test | Examine association between survival and gender |
+
+**Shapiro-Wilk Test**
+
+```r
+set.seed(42)
+
+shapiro.test(sample(df$Age, 100))
+shapiro.test(sample(df$Fare, 100))
+```
+
+**Wilcoxon Rank-Sum Test**
+
+```r
+wilcox.test(Fare ~ Sex, data = df)
+```
+
+**Chi-Square Test**
+
+```r
+chisq.test(table(df$Survived, df$Sex))
+```
+
+### 03. Correlation Analysis
+
+```r
+cor(
+  df[, c("Age", "SibSp", "Parch", "Fare")],
+  use = "complete.obs"
+)
+```
+
+This explores numerical relationships among selected passenger features.
+
+### 04. Train-Test Split
+
+The dataset is divided into training and testing subsets.
+
+<box border radius="lg" padding={3} gap={2}>
+  **80% Training Data / 20% Testing Data**
+  <row height="18px" radius="md" clip gap="2px">
+    <box background="#2563EB" flex={8}/>
+    <box background="#16A34A" flex={2}/>
+  </row>
+  <row justify="between">
+    <row align="center" gap={1}>
+      <box size="9px" radius="xs" background="#2563EB"/>
+      <text color="secondary" size="xs">80% Training</text>
+    </row>
+    <row align="center" gap={1}>
+      <box size="9px" radius="xs" background="#16A34A"/>
+      <text color="secondary" size="xs">20% Testing</text>
+    </row>
+  </row>
+</box>
+
+```r
+n <- nrow(df)
+
+train_idx <- sample(
+  seq_len(n),
+  size = floor(0.8 * n)
+)
+
+train_data <- df[train_idx, ]
+test_data <- df[-train_idx, ]
+```
+
+### 05. Logistic Regression Model
+
+A Logistic Regression classifier is trained using:
+
+- Pclass
+- Sex
+- Age
+- Fare
+- SibSp
+- Parch
+
+```r
+model_logit <- glm(
+  Survived ~ Pclass + Sex + Age +
+    Fare + SibSp + Parch,
+  data = train_data,
+  family = binomial()
+)
+
+summary(model_logit)
+```
+
+### 06. Prediction & Classification
+
+The model generates survival probabilities for the testing dataset.
+
+```r
+pred_prob <- predict(
+  model_logit,
+  newdata = test_data,
+  type = "response"
+)
+
+pred_class <- ifelse(
+  pred_prob > 0.5,
+  1,
+  0
+)
+
+pred_class <- factor(
+  pred_class,
+  levels = c(0, 1)
+)
+```
+
+### 07. Confusion Matrix & Accuracy
+
+```r
+conf_matrix <- table(
+  Predicted = pred_class,
+  Actual = test_data$Survived
+)
+
+print(conf_matrix)
+
+accuracy <- sum(diag(conf_matrix)) /
+  sum(conf_matrix)
+
+cat(
+  "Test Accuracy:",
+  round(accuracy * 100, 2),
+  "%\n"
+)
+```
+
+**Evaluation Metrics**
+
+| Metric | Purpose |
+|---|---|
+| True Positive | Correctly predicted survival |
+| True Negative | Correctly predicted non-survival |
+| False Positive | Incorrectly predicted survival |
+| False Negative | Missed survival prediction |
+| Accuracy | Overall correct predictions |
+
+### 08. Model Diagnostics
+
+The project generates four standard diagnostic plots using the built-in R plotting method.
+
+```r
+par(mfrow = c(2, 2))
+
+plot(model_logit)
+
+par(mfrow = c(1, 1))
+```
+
+These plots help inspect model fit, residual patterns, and potentially influential observations.
+
+<row align="center" gap={2}>
+  <icon name="check-circle-filled" color="success"/>
+  **Stage 03 Output:** Logistic Regression model, test predictions, confusion matrix, accuracy and diagnostic plots.
+</row>
+
+---
+
+# 🛠️ 08 — TECHNOLOGY STACK
 
 <div align="center">
 
-### POWERED BY MODERN DATA ANALYSIS TOOLS
+### BUILT WITH R & STATISTICAL COMPUTING
 
-*Simple tools. Statistical thinking. Meaningful insights.*
+*Simple tools powering a complete analytical workflow.*
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=r,git,github&theme=dark&perline=3" alt="R, Git and GitHub"/>
+<img src="https://skillicons.dev/icons?i=r,git,github&theme=dark&perline=3" alt="R Git GitHub"/>
 
 </div>
 
@@ -522,27 +689,29 @@ plot(
 
 | Technology | Purpose |
 |---|---|
-| <img src="https://cdn.simpleicons.org/r/276DC3" width="22" alt="R"/> **R Programming** | Statistical computing and data analysis |
-| <img src="https://cdn.simpleicons.org/rstudio/75AADB" width="22" alt="RStudio"/> **Base R** | Data manipulation and statistical operations |
-| <img src="https://cdn.simpleicons.org/r/276DC3" width="22" alt="R Graphics"/> **R Graphics** | Statistical charts and visualizations |
+| <img src="https://cdn.simpleicons.org/r/276DC3" width="22" alt="R"/> **R Programming** | Statistical computing and analysis |
+| **Base R** | Data manipulation and processing |
+| **R Graphics** | Statistical visualization |
+| **GLM** | Logistic Regression classification |
+| **CSV** | Dataset storage and exchange |
 | <img src="https://cdn.simpleicons.org/git/F05032" width="22" alt="Git"/> **Git** | Version control |
-| <img src="https://cdn.simpleicons.org/github/FFFFFF" width="22" alt="GitHub"/> **GitHub** | Source code hosting |
-| 📄 **CSV** | Structured dataset storage |
+| <img src="https://cdn.simpleicons.org/github/FFFFFF" width="22" alt="GitHub"/> **GitHub** | Repository hosting |
 
-### Core Concepts Demonstrated
+### Core Statistical Concepts
 
-- Exploratory Data Analysis (EDA)
-- Data Cleaning and Transformation
-- Missing Value Imputation
-- Outlier Inspection
+- Exploratory Data Analysis
+- Median Imputation
 - Min-Max Normalization
 - Categorical Encoding
 - Correlation Analysis
-- Statistical Visualization
+- Hypothesis Testing
+- Logistic Regression
+- Confusion Matrix
+- Model Diagnostics
 
 ---
 
-# 📁 08 — PROJECT STRUCTURE
+# 📁 09 — REPOSITORY STRUCTURE
 
 ```text
 titanic-r-analysis/
@@ -553,134 +722,141 @@ titanic-r-analysis/
 │   └── Original Titanic passenger dataset
 │
 ├── titanic_analysis.R
-│   └── Week 1: Data cleaning and preprocessing
+│   └── Stage 01: Data cleaning and preprocessing
 │
 ├── titanic_cleaned.csv
-│   └── Processed passenger dataset
+│   └── Processed dataset shared between stages
 │
-└── week2_visualization.R
-    └── Week 2: Statistical data visualization
+├── week2_visualization.R
+│   └── Stage 02: Statistical visualizations
+│
+└── week3_modeling.R
+    └── Stage 03: Statistical testing and
+        Logistic Regression modeling
 ```
 
-### File Directory
+### File Responsibilities
 
-| File | Description |
+| File | Responsibility |
 |---|---|
-| `tested.csv` | Original dataset |
-| `titanic_analysis.R` | Data analysis and preprocessing |
-| `titanic_cleaned.csv` | Cleaned dataset |
-| `week2_visualization.R` | Four visualization scripts |
-| `README.md` | Project documentation |
+| `tested.csv` | Original passenger data |
+| `titanic_analysis.R` | Data cleaning, EDA and preprocessing |
+| `titanic_cleaned.csv` | Shared processed dataset |
+| `week2_visualization.R` | Four statistical visualizations |
+| `week3_modeling.R` | Hypothesis testing and Logistic Regression |
+| `README.md` | Complete project documentation |
 
 ---
 
-# 🚀 09 — INSTALLATION & EXECUTION
+# 🚀 10 — INSTALLATION & EXECUTION
 
 ### Prerequisites
 
 - [R Programming Language](https://www.r-project.org/)
-- [RStudio Desktop](https://posit.co/download/rstudio-desktop/) — Optional
+- [RStudio Desktop](https://posit.co/download/rstudio-desktop/) (Optional)
 
-### Step 01 — Clone Repository
+No external R packages are required by the current scripts.
+
+### Step 01 — Clone the Repository
 
 ```bash
 git clone https://github.com/Sanhita2006/titanic-r-analysis.git
 ```
 
-### Step 02 — Navigate to Project
+### Step 02 — Open Project Directory
 
 ```bash
 cd titanic-r-analysis
 ```
 
-### Step 03 — Open RStudio
-
-Open the cloned project folder in RStudio.
-
-### Step 04 — Execute Week 1
-
-Run the following command:
+### Step 03 — Execute Stage 01
 
 ```r
 source("titanic_analysis.R")
 ```
 
-This will:
+This creates the cleaned dataset.
 
-- Load the original dataset.
-- Perform exploratory analysis.
-- Handle missing values.
-- Normalize selected features.
-- Encode categorical variables.
-- Generate the correlation matrix.
-- Create the initial charts.
-- Export `titanic_cleaned.csv`.
-
-### Step 05 — Execute Week 2
-
-After Week 1 completes successfully:
+### Step 04 — Execute Stage 02
 
 ```r
 source("week2_visualization.R")
 ```
 
-This generates the four additional visualizations.
+This generates the four visualizations.
 
-<box border radius="lg" padding={3} gap={2}>
-  <row align="center" gap={2}>
-    <icon name="info" color="info" size="lg"/>
-    **Execution Note**
-  </row>
-  Always run Week 1 before Week 2 because the second script depends on `titanic_cleaned.csv`.
+### Step 05 — Execute Stage 03
 
-  The current scripts use Base R functions and do not require external R packages.
-</box>
+```r
+source("week3_modeling.R")
+```
+
+This performs statistical testing, trains the Logistic Regression model, and displays its evaluation outputs.
+
+### Execution Order
+
+```text
+tested.csv
+    |
+    v
+titanic_analysis.R
+    |
+    v
+titanic_cleaned.csv
+    |
+    +----------------------+
+    |                      |
+    v                      v
+week2_visualization.R   week3_modeling.R
+    |                      |
+    v                      v
+Four Charts             Model Evaluation
+```
+
+**Important:** Run the first script before running Week 2 or Week 3 because both later scripts depend on `titanic_cleaned.csv`.
 
 ---
 
-# 🧠 10 — KEY LEARNINGS
+# 🧠 11 — KEY LEARNINGS
 
-By completing this project, the following practical concepts were explored:
-
-| Skill | Learning Outcome |
+| Area | Skills Developed |
 |---|---|
-| R Programming | Working with R syntax and functions |
-| Data Import | Reading and handling CSV files |
-| EDA | Exploring dataset structure and statistics |
-| Data Cleaning | Handling incomplete records |
-| Imputation | Applying median-based missing value treatment |
-| Normalization | Scaling numerical features |
-| Encoding | Transforming categorical variables |
-| Statistics | Understanding correlation |
-| Visualization | Creating different chart types |
-| Data Export | Saving processed datasets |
+| R Programming | R syntax, functions and data structures |
+| Data Preparation | Importing, cleaning and transforming data |
+| EDA | Understanding data distributions |
+| Statistics | Hypothesis testing and correlation |
+| Visualization | Creating and interpreting charts |
+| Classification | Logistic Regression |
+| Evaluation | Confusion matrix and accuracy |
+| Diagnostics | Inspecting model diagnostic plots |
+| Reproducibility | Organizing a multi-stage workflow |
 
 ---
 
-# 🔮 11 — FUTURE ROADMAP
+# 🔮 12 — FUTURE ROADMAP
 
-The project can be extended with additional analytical capabilities.
+The following improvements can expand the analytical capabilities of this project.
 
-| Planned Enhancement | Description |
+| Enhancement | Proposed Improvement |
 |---|---|
-| Advanced EDA | Deeper analysis of passenger attributes |
-| Correlation Heatmap | Visualize numerical relationships |
-| Additional Charts | Add density plots and comparative boxplots |
-| Statistical Testing | Perform hypothesis testing |
-| Feature Engineering | Create new analytical variables |
-| Interactive Dashboard | Build an interactive analytics interface |
-| Machine Learning | Explore passenger survival prediction |
-| Model Evaluation | Evaluate future predictive models |
+| Advanced EDA | More detailed passenger survival analysis |
+| Visual Analytics | Correlation heatmaps and additional charts |
+| Cross-Validation | More robust model validation |
+| Model Comparison | Compare Logistic Regression with Decision Trees |
+| Performance Metrics | Precision, Recall, F1-score and ROC-AUC |
+| Feature Engineering | Create additional passenger features |
+| Interactive Dashboard | Build an interactive analytics dashboard |
+| Model Deployment | Create an interface for survival predictions |
 
-<badge color="discovery">Future Scope</badge> These are planned enhancements, not currently implemented features.
+<badge color="discovery">Future Scope</badge> These are planned enhancements, not existing implementations.
 
 ---
 
-# 👩‍💻 12 — AUTHOR
+# 👩‍💻 13 — AUTHOR
 
 <div align="center">
 
-### SANHITA BHATTACHARJEE
+## SANHITA BHATTACHARJEE
 
 **Computer Science & Engineering Student**
 
@@ -689,19 +865,19 @@ Interested in Data Analytics, Programming, and Technology.
 <br/>
 
 <a href="https://github.com/Sanhita2006">
-<img src="https://img.shields.io/badge/GitHub-Sanhita2006-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Sanhita2006-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
 </a>
 
 <br/><br/>
 
 ---
 
-### 🚢 EXPLORE · ANALYZE · VISUALIZE
+# 🚢 FROM DATA TO DECISIONS
 
-**Turning Data Into Understanding.**
+### EXPLORE. ANALYZE. VISUALIZE. PREDICT.
 
-*Built with R Programming and a passion for learning Data Analytics.*
+*Built with R Programming and a passion for Data Analytics.*
 
-⭐ If you find this project useful, consider giving it a star!
+⭐ If you find this project interesting, consider giving it a star!
 
 </div>
